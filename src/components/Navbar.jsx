@@ -1,11 +1,16 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
+import {
+  useDisconnect
+} from "@reown/appkit/react";
 
 export default function Navbar() {
   const navigate = useNavigate();
 
   const baseURL = import.meta.env.VITE_API_BASE_URL;
+
+  const { disconnect } = useDisconnect();
 
   const handleLogout = async () => {
     try {
@@ -27,6 +32,7 @@ export default function Navbar() {
       if (response.ok && data.status) {
         toast.success(data.message || "Logged out successfully");
         localStorage.removeItem("token");
+        disconnect();
         navigate("/");
       } else {
         toast.error(data.message || "Logout failed");
