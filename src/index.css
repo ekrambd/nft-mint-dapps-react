@@ -1,0 +1,121 @@
+/* Current font */
+body {
+  font-family: "Source Sans Pro", sans-serif;
+  min-height: 100vh; /* Ensure body takes full height */
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Wrapper fills viewport */
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Content-wrapper grows to fill space between header and footer */
+.content-wrapper {
+  flex: 1 0 auto; /* Grow to fill available space */
+  padding: 1rem; /* Optional padding */
+  background-color: #f4f6f9; /* Optional AdminLTE background */
+}
+
+/* Footer sticks to the bottom */
+.main-footer {
+  flex-shrink: 0;
+  text-align: center;
+  padding: 0.75rem 1rem;
+  background-color: #fff;
+  border-top: 1px solid #dee2e6;
+}
+
+/* Optional: sidebar scroll */
+.sidebar {
+  height: 100%;
+  overflow-y: auto;
+}
+
+
+.pagination {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  gap: 6px;
+  padding-left: 0;
+}
+
+.page-item {
+  cursor: pointer;
+}
+
+.page-link {
+  color: #007bff;
+  padding: 6px 12px;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+}
+
+.page-item.active .page-link {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+
+
+/* Container for the switch */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 26px;
+}
+
+/* Hide default checkbox */
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Slider background */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc; /* inactive color */
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+/* Circle inside the slider */
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+/* When checked */
+.toggle-switch input:checked + .slider {
+  background-color: #28a745; /* active color */
+}
+
+/* Move circle when checked */
+.toggle-switch input:checked + .slider:before {
+  transform: translateX(24px);
+}
+
+/* Optional: add small status text */
+.toggle-label {
+  margin-left: 8px;
+  font-weight: 500;
+}
