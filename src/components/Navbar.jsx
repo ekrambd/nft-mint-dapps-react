@@ -14,7 +14,7 @@ export default function Navbar() {
 
   const handleLogout = async () => {
     try {
-      const token = localStorage.getItem("token"); // store your token on login
+      const token = localStorage.getItem("token");
       const response = await fetch(
         `${baseURL}/api/v1/admin/logout`,
         {
@@ -33,7 +33,7 @@ export default function Navbar() {
         toast.success(data.message || "Logged out successfully");
         localStorage.removeItem("token");
         disconnect();
-        navigate("/");
+        navigate("/admin/login");
       } else {
         toast.error(data.message || "Logout failed");
       }

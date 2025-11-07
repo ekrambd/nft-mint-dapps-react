@@ -1,4 +1,6 @@
 import { Routes, Route } from "react-router-dom";
+import AdminLayout from './components/Layout'
+import Home from "./pages/Home";
 import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
 import AddCategory from "./pages/AddCategory";
@@ -40,10 +42,13 @@ createAppKit({
 export default function App() {
   return (
     <Routes>
-      <Route path="/" element={<Login />} />
+
+      <Route path="/" element={<Home />} />
+
+      <Route path="/admin/login" element={<Login />} />
 
       <Route
-        path="/dashboard"
+        path="/admin/dashboard"
         element={
           <ProtectedRoute>
             <Dashboard />
@@ -53,7 +58,7 @@ export default function App() {
 
 
       <Route
-        path="/nft/add"
+        path="/admin/nft/add"
         element={
           <ProtectedRoute>
             <AddNFT />
@@ -62,7 +67,7 @@ export default function App() {
       />
 
       <Route
-        path="/nfts"
+        path="/admin/nfts"
         element={
           <ProtectedRoute>
             <AllNFT />
@@ -72,7 +77,7 @@ export default function App() {
 
 
       <Route
-        path="/nfts/edit/:id"
+        path="/admin/nfts/edit/:id"
         element={
           <ProtectedRoute>
             <EditNFT />
@@ -80,69 +85,6 @@ export default function App() {
         }
       />
      
-     {/* category routes start */}
-      <Route
-        path="/category/add"
-        element={
-          <ProtectedRoute>
-            <AddCategory />
-          </ProtectedRoute>
-        }
-      />
-
-      <Route
-        path="/categories"
-        element={
-          <ProtectedRoute>
-            <AllCategory />
-          </ProtectedRoute>
-        }
-      />
-
-
-
-      <Route
-        path="/categories/edit/:id"
-        element={
-          <ProtectedRoute>
-            <EditCategory />
-          </ProtectedRoute>
-        }
-      />
-
-    {/* category routes end */}
-
-    {/* unit routes start */}
-    
-      <Route
-        path="/unit/add"
-        element={
-          <ProtectedRoute>
-            <AddUnit />
-          </ProtectedRoute>
-        }
-      />
-
-      <Route
-        path="/units"
-        element={
-          <ProtectedRoute>
-            <AllUnit />
-          </ProtectedRoute>
-        }
-      />
-
-
-
-      <Route
-        path="/units/edit/:id"
-        element={
-          <ProtectedRoute>
-            <EditUnit />
-          </ProtectedRoute>
-        }
-      />
-    {/* unit routes end */}
     </Routes>
   );
 }

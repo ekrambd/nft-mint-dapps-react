@@ -33,7 +33,7 @@ export default function Layout({ onLogout }) {
           <nav className="mt-2">
             <ul className="nav nav-pills nav-sidebar flex-column">
               <li className="nav-item">
-                <Link to="/" className="nav-link">
+                <Link to="/admin/dashboard" className="nav-link">
                   <i className="nav-icon fas fa-tachometer-alt"></i>
                   <p>Dashboard</p>
                 </Link>

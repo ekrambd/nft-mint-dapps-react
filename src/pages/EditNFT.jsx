@@ -144,7 +144,7 @@ export default function EditNFT() {
     console.log("TX HASH:", tx.hash);
 
     if (fileInputRef.current) fileInputRef.current.value = "";
-    navigate("/nfts");
+    navigate("/admin/nfts");
   } catch (err) {
     console.error(err);
     toast.error("Something went wrong: " + err.message);

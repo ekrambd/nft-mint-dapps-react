@@ -20,7 +20,7 @@ export default function Sidebar() {
             {/* Dashboard */}
             <li className="nav-item">
               <NavLink
-                to="/dashboard"
+                to="/admin/dashboard"
                 className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}
               >
                 <i className="nav-icon fas fa-tachometer-alt"></i>
@@ -47,13 +47,13 @@ export default function Sidebar() {
                 style={{ display: nftOpen ? "block" : "none" }}
               >
                 <li className="nav-item">
-                  <Link to="/nft/add" className="nav-link">
+                  <Link to="/admin/nft/add" className="nav-link">
                     <i className="far fa-circle nav-icon"></i>
                     <p>Add NFT</p>
                   </Link>
                 </li>
                 <li className="nav-item">
-                  <Link to="/nfts" className="nav-link">
+                  <Link to="/admin/nfts" className="nav-link">
                     <i className="far fa-circle nav-icon"></i>
                     <p>All NFT</p>
                   </Link>

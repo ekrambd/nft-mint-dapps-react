@@ -7,15 +7,15 @@ import App from "./App.jsx";
 import $ from "jquery";
 window.$ = window.jQuery = $;
 
-// Bootstrap JS
-import "bootstrap/dist/js/bootstrap.bundle.min.js";
+// // Bootstrap JS
+// import "bootstrap/dist/js/bootstrap.bundle.min.js";
 
-// AdminLTE CSS + JS
-import "admin-lte/dist/css/adminlte.min.css";
-import "admin-lte/dist/js/adminlte.min.js";
+// // AdminLTE CSS + JS
+// import "admin-lte/dist/css/adminlte.min.css";
+// import "admin-lte/dist/js/adminlte.min.js";
 
-// FontAwesome
-import "@fortawesome/fontawesome-free/css/all.min.css";
+// // FontAwesome
+// import "@fortawesome/fontawesome-free/css/all.min.css";
 
 import "./index.css";
 

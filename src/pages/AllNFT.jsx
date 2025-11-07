@@ -121,7 +121,7 @@ const handleDelete = async (id,token_id) => {
 
   // Navigate to edit page
   const handleEdit = (id) => {
-    navigate(`/nfts/edit/${id}`);
+    navigate(`/admin/nfts/edit/${id}`);
   };
 
   return (

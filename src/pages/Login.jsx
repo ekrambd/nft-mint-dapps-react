@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from 'react';
 import {
   useAppKit,
@@ -58,7 +59,7 @@ export default function Login() {
         localStorage.setItem("token", response.data.token);
         //disconnect();
         setTimeout(() => {
-          navigate("/dashboard");
+          navigate("/admin/dashboard");
         }, 1000);
       }
     } catch (error) {
